@@ -308,7 +308,7 @@ target-version = "py310"
 src = ["src", "tests"]
 
 [tool.ruff.lint.isort]
-known-first-party = ["jarvis"]
+known-first-party = ["jarvis", "tests"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "W"]

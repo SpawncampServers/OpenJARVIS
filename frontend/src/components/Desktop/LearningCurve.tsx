@@ -121,8 +121,8 @@ const styles: Record<string, React.CSSProperties> = {
     color: '#a6e3a1',
   },
   badgeDisabled: {
-    backgroundColor: '#f3858833',
-    color: '#f38588',
+    backgroundColor: '#FF8A0033',
+    color: '#FF8A00',
   },
   chartContainer: {
     backgroundColor: '#313244',
@@ -162,9 +162,9 @@ const styles: Record<string, React.CSSProperties> = {
     backgroundColor: '#89b4fa',
   },
   error: {
-    color: '#f38588',
+    color: '#FF8A00',
     padding: 12,
-    backgroundColor: '#f3858811',
+    backgroundColor: '#FF8A0011',
     borderRadius: 8,
     fontSize: 13,
   },

@@ -50,7 +50,7 @@ const colors = {
   accent: '#89b4fa',
   green: '#a6e3a1',
   yellow: '#f9e2af',
-  red: '#f38ba8',
+  amber: '#FF8A00',
   purple: '#cba6f7',
   border: '#45475a',
 } as const;
@@ -211,13 +211,13 @@ const styles: Record<string, React.CSSProperties> = {
     textAlign: 'center' as const,
   },
   errorBanner: {
-    background: 'rgba(243,139,168,0.1)',
-    border: `1px solid ${colors.red}`,
+    background: 'rgba(255, 138, 0, 0.1)',
+    border: `1px solid ${colors.amber}`,
     borderRadius: 8,
     padding: '10px 16px',
     marginBottom: 16,
     fontSize: 13,
-    color: colors.red,
+    color: colors.amber,
   },
 };
 
@@ -448,7 +448,7 @@ export function SavingsDashboard({ apiUrl }: { apiUrl: string }) {
           </div>
           <div style={{ marginBottom: 10 }}>
             <div style={{ fontSize: 12, color: colors.textMuted, marginBottom: 4 }}>
-              Email <span style={{ color: colors.red }}>*</span>
+              Email <span style={{ color: colors.amber }}>*</span>
               <span style={{ fontWeight: 400, marginLeft: 4, opacity: 0.7 }}>(never shown publicly)</span>
             </div>
             <input
@@ -470,7 +470,7 @@ export function SavingsDashboard({ apiUrl }: { apiUrl: string }) {
               }}
             />
             {nameError && (
-              <div style={{ fontSize: 12, color: colors.red, marginTop: 4 }}>{nameError}</div>
+              <div style={{ fontSize: 12, color: colors.amber, marginTop: 4 }}>{nameError}</div>
             )}
           </div>
           <div style={{ display: 'flex', gap: 8 }}>
@@ -510,7 +510,7 @@ export function SavingsDashboard({ apiUrl }: { apiUrl: string }) {
                   padding: '8px 14px',
                   borderRadius: 8,
                   background: 'transparent',
-                  color: colors.red,
+                  color: colors.amber,
                   fontSize: 13,
                   border: `1px solid ${colors.border}`,
                   cursor: 'pointer',
@@ -621,7 +621,7 @@ export function SavingsDashboard({ apiUrl }: { apiUrl: string }) {
               </div>
               <div>
                 <div style={styles.breakdownLabel}>HEAVY USE</div>
-                <div style={{ ...styles.breakdownValue, color: colors.red, fontSize: 20 }}>
+                <div style={{ ...styles.breakdownValue, color: colors.amber, fontSize: 20 }}>
                   ${cloudAgent.heavy_low}&ndash;{cloudAgent.heavy_high}+/mo
                 </div>
               </div>

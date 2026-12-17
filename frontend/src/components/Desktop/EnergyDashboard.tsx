@@ -52,7 +52,7 @@ const colors = {
   accent: '#89b4fa',
   green: '#a6e3a1',
   yellow: '#f9e2af',
-  red: '#f38ba8',
+  amber: '#FF8A00',
   border: '#45475a',
 } as const;
 
@@ -158,13 +158,13 @@ const styles: Record<string, React.CSSProperties> = {
     textAlign: 'center' as const,
   },
   errorBanner: {
-    background: 'rgba(243,139,168,0.1)',
-    border: `1px solid ${colors.red}`,
+    background: 'rgba(255, 138, 0, 0.1)',
+    border: `1px solid ${colors.amber}`,
     borderRadius: 8,
     padding: '10px 16px',
     marginBottom: 16,
     fontSize: 13,
-    color: colors.red,
+    color: colors.amber,
   },
   thermalStatus: {
     display: 'inline-flex',
@@ -198,7 +198,7 @@ function formatTimestamp(ts: string): string {
 function thermalIndicator(avgPower: number): { label: string; color: string } {
   if (avgPower < 50) return { label: 'Cool', color: colors.green };
   if (avgPower < 150) return { label: 'Warm', color: colors.yellow };
-  return { label: 'Hot', color: colors.red };
+  return { label: 'Hot', color: colors.amber };
 }
 
 // ---------------------------------------------------------------------------

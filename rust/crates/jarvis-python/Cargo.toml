@@ -1,0 +1,32 @@
+[package]
+name = "openjarvis-python"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "openjarvis_rust"
+crate-type = ["cdylib"]
+
+[dependencies]
+openjarvis-core = { path = "../jarvis-core" }
+openjarvis-engine = { path = "../jarvis-engine" }
+openjarvis-security = { path = "../jarvis-security" }
+openjarvis-tools = { path = "../jarvis-tools" }
+openjarvis-agents = { path = "../jarvis-agents" }
+openjarvis-traces = { path = "../jarvis-traces" }
+openjarvis-telemetry = { path = "../jarvis-telemetry" }
+openjarvis-learning = { path = "../jarvis-learning" }
+openjarvis-mcp = { path = "../jarvis-mcp" }
+openjarvis-sessions = { path = "../jarvis-sessions" }
+openjarvis-workflow = { path = "../jarvis-workflow" }
+openjarvis-skills = { path = "../jarvis-skills" }
+openjarvis-recipes = { path = "../jarvis-recipes" }
+openjarvis-templates = { path = "../jarvis-templates" }
+openjarvis-a2a = { path = "../jarvis-a2a" }
+openjarvis-scheduler = { path = "../jarvis-scheduler" }
+pyo3 = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+once_cell = { workspace = true }
+parking_lot = { workspace = true }

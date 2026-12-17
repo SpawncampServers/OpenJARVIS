@@ -596,7 +596,7 @@ function ToolsPicker({
                 color: hovered
                   ? hovered.configured
                     ? 'var(--color-accent)'
-                    : '#f59e0b'
+                    : '#FF8A00'
                   : 'var(--color-text-tertiary)',
                 opacity: hovered ? 1 : 0.5,
               }}
@@ -1842,7 +1842,7 @@ function InteractTab({ agentId, agentStatus, onRunStateChange }: { agentId: stri
           <div
             className="text-sm px-3 py-2 rounded-lg"
             style={{
-              background: 'rgba(255,80,80,0.08)',
+              background: 'rgba(255, 138, 0, 0.08)',
               border: '1px solid var(--color-error)',
               color: 'var(--color-error)',
             }}
@@ -2374,11 +2374,11 @@ const MESSAGING_CHANNELS: MessagingChannelConfig[] = [
     setupSteps: [
       '1. Go to api.slack.com/apps → click "Create New App" → choose "From an app manifest"',
       '2. Select your workspace. When asked for the manifest format, choose JSON. Then paste the manifest below (click "Copy" to copy it):',
-      'COPYABLE:{"display_information":{"name":"Ultron"},"features":{"app_home":{"home_tab_enabled":true,"messages_tab_enabled":true,"messages_tab_read_only_enabled":false},"bot_user":{"display_name":"Ultron","always_online":true}},"oauth_config":{"scopes":{"bot":["chat:write","im:write","im:read","im:history","mpim:read","mpim:history","users:read","channels:read","channels:history","channels:join","groups:read","groups:history","app_mentions:read"]}},"settings":{"event_subscriptions":{"bot_events":["message.im"]},"socket_mode_enabled":true}}',
+      'COPYABLE:{"display_information":{"name":"JARVIS"},"features":{"app_home":{"home_tab_enabled":true,"messages_tab_enabled":true,"messages_tab_read_only_enabled":false},"bot_user":{"display_name":"JARVIS","always_online":true}},"oauth_config":{"scopes":{"bot":["chat:write","im:write","im:read","im:history","mpim:read","mpim:history","users:read","channels:read","channels:history","channels:join","groups:read","groups:history","app_mentions:read"]}},"settings":{"event_subscriptions":{"bot_events":["message.im"]},"socket_mode_enabled":true}}',
       '3. Click "Next" → review the summary → click "Create". Then go to "Install App" in the left sidebar → click "Install to Workspace" → click "Allow"',
       '4. In the left sidebar, click "OAuth & Permissions". Copy the "Bot User OAuth Token" (starts with xoxb-...)',
       '5. In the left sidebar, click "Basic Information" → scroll to "App-Level Tokens" → click "Generate Token and Scopes" → name it "socket" → click "Add Scope" → select "connections:write" → click "Generate" → copy the token (starts with xapp-...)',
-      '6. (Optional) Still in "Basic Information", scroll to "Display Information" → upload the Ultron icon as the app icon',
+      '6. (Optional) Still in "Basic Information", scroll to "Display Information" → upload the JARVIS icon as the app icon',
       '7. Paste both tokens below and click Connect',
     ],
     fields: [
@@ -2386,7 +2386,7 @@ const MESSAGING_CHANNELS: MessagingChannelConfig[] = [
       { key: 'app_token', label: 'App Token', placeholder: 'xapp-...', type: 'password', required: true },
     ],
     activeLabel: () => 'Connected to Slack',
-    howToUse: () => 'Open Slack and DM @Ultron to talk to your agent.',
+    howToUse: () => 'Open Slack and DM @JARVIS to talk to your agent.',
   },
 ];
 

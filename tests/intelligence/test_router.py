@@ -2,10 +2,10 @@
 
 from __future__ import annotations
 
-from ultron.core.registry import ModelRegistry
-from ultron.core.types import ModelSpec
-from ultron.learning._stubs import RoutingContext
-from ultron.learning.routing.router import (
+from jarvis.core.registry import ModelRegistry
+from jarvis.core.types import ModelSpec
+from jarvis.learning._stubs import RoutingContext
+from jarvis.learning.routing.router import (
     HeuristicRouter,
     build_routing_context,
 )

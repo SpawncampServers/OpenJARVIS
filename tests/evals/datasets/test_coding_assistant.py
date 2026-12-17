@@ -1,6 +1,6 @@
 """Tests for the coding_assistant dataset."""
 
-from ultron.evals.datasets.coding_assistant import CodingAssistantDataset
+from jarvis.evals.datasets.coding_assistant import CodingAssistantDataset
 
 
 def test_dataset_loads():

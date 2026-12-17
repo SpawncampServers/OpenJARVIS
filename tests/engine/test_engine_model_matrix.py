@@ -5,11 +5,11 @@ from __future__ import annotations
 import httpx
 import pytest
 
-from ultron.core.registry import EngineRegistry
-from ultron.core.types import Message, Role
-from ultron.engine._base import EngineConnectionError
-from ultron.engine.ollama import OllamaEngine
-from ultron.engine.openai_compat_engines import (
+from jarvis.core.registry import EngineRegistry
+from jarvis.core.types import Message, Role
+from jarvis.engine._base import EngineConnectionError
+from jarvis.engine.ollama import OllamaEngine
+from jarvis.engine.openai_compat_engines import (
     AppleFmEngine,
     ExoEngine,
     LemonadeEngine,

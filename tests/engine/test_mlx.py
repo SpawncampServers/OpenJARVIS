@@ -6,10 +6,10 @@ import httpx
 import pytest
 import respx
 
-from ultron.core.registry import EngineRegistry
-from ultron.core.types import Message, Role
-from ultron.engine._base import EngineConnectionError
-from ultron.engine.openai_compat_engines import MLXEngine
+from jarvis.core.registry import EngineRegistry
+from jarvis.core.types import Message, Role
+from jarvis.engine._base import EngineConnectionError
+from jarvis.engine.openai_compat_engines import MLXEngine
 
 
 @pytest.fixture()

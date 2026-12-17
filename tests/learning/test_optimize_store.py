@@ -1,9 +1,9 @@
-"""Tests for ultron.optimize.store module."""
+"""Tests for jarvis.optimize.store module."""
 
 from __future__ import annotations
 
-from ultron.learning.optimize.store import OptimizationStore
-from ultron.learning.optimize.types import (
+from jarvis.learning.optimize.store import OptimizationStore
+from jarvis.learning.optimize.types import (
     OptimizationRun,
     SampleScore,
     SearchDimension,

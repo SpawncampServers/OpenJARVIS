@@ -4,14 +4,14 @@ from __future__ import annotations
 
 from types import SimpleNamespace
 
-from ultron.core.config import UltronConfig
-from ultron.core.types import ToolCall
-from ultron.security.capabilities import CapabilityPolicy
-from ultron.skills.executor import SkillExecutor
-from ultron.skills.tool_adapter import SkillTool
-from ultron.skills.types import SkillManifest, SkillStep
-from ultron.system import SystemBuilder
-from ultron.tools.repl import ReplTool
+from jarvis.core.config import JARVISConfig
+from jarvis.core.types import ToolCall
+from jarvis.security.capabilities import CapabilityPolicy
+from jarvis.skills.executor import SkillExecutor
+from jarvis.skills.tool_adapter import SkillTool
+from jarvis.skills.types import SkillManifest, SkillStep
+from jarvis.system import SystemBuilder
+from jarvis.tools.repl import ReplTool
 
 
 class _HealthyEngine:
@@ -52,7 +52,7 @@ class _PipelineSkillManager:
 def test_builder_nested_skill_cannot_fall_back_to_default_identity(
     tmp_path, monkeypatch
 ) -> None:
-    config = UltronConfig()
+    config = JARVISConfig()
     config.telemetry.enabled = False
     config.traces.enabled = False
     config.skills.enabled = True
@@ -68,7 +68,7 @@ def test_builder_nested_skill_cannot_fall_back_to_default_identity(
     repl = ReplTool()
 
     monkeypatch.setattr(
-        "ultron.security.setup_security",
+        "jarvis.security.setup_security",
         lambda config, engine, bus: SimpleNamespace(
             engine=engine,
             capability_policy=policy,
@@ -76,7 +76,7 @@ def test_builder_nested_skill_cannot_fall_back_to_default_identity(
             audit_logger=None,
         ),
     )
-    monkeypatch.setattr("ultron.skills.manager.SkillManager", _PipelineSkillManager)
+    monkeypatch.setattr("jarvis.skills.manager.SkillManager", _PipelineSkillManager)
 
     builder = (
         SystemBuilder(config)

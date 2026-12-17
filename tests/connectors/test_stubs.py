@@ -5,13 +5,13 @@ from __future__ import annotations
 from datetime import datetime
 from typing import Iterator, Optional
 
-from ultron.connectors._stubs import (
+from jarvis.connectors._stubs import (
     Attachment,
     BaseConnector,
     Document,
     SyncStatus,
 )
-from ultron.core.registry import ConnectorRegistry
+from jarvis.core.registry import ConnectorRegistry
 
 
 class FakeConnector(BaseConnector):

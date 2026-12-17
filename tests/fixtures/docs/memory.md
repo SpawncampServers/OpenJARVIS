@@ -1,6 +1,6 @@
 # Memory and Retrieval
 
-Ultron stores facts the agent has learned so it can retrieve them later.
+JARVIS stores facts the agent has learned so it can retrieve them later.
 
 ## Backends
 

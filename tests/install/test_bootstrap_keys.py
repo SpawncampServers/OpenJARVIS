@@ -1,10 +1,10 @@
-"""Tests for ultron.cli._bootstrap.detect_cloud_keys."""
+"""Tests for jarvis.cli._bootstrap.detect_cloud_keys."""
 
 from __future__ import annotations
 
 import pytest
 
-from ultron.cli import _bootstrap
+from jarvis.cli import _bootstrap
 
 ALL_KEYS = (
     "OPENROUTER_API_KEY",

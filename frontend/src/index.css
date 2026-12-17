@@ -4,50 +4,50 @@
 @custom-variant dark (&:is(.dark *));
 
 /*
- * Ultron design tokens.
+ * JARVIS design tokens.
  * Zinc/slate neutrals, blue accent. Light default, dark via class or system pref.
  */
 
 @layer base {
   :root {
-    --color-bg: #f9f9f9;
-    --color-bg-secondary: #f4f4f5;
-    --color-bg-tertiary: #e4e4e7;
-    --color-surface: #ffffff;
-    --color-sidebar: rgba(250, 250, 250, 0.85);
-    --color-border: rgba(0, 0, 0, 0.08);
-    --color-border-subtle: rgba(0, 0, 0, 0.04);
+    --color-bg: #14112B;
+    --color-bg-secondary: #0A0B10;
+    --color-bg-tertiary: #1B1B35;
+    --color-surface: #14112B;
+    --color-sidebar: rgba(20, 17, 43, 0.88);
+    --color-border: rgba(25, 211, 240, 0.14);
+    --color-border-subtle: rgba(25, 211, 240, 0.07);
 
-    --color-text: #09090b;
-    --color-text-secondary: #71717a;
-    --color-text-tertiary: #a1a1aa;
-    --color-text-inverse: #fafafa;
+    --color-text: #FFF8EE;
+    --color-text-secondary: #A8BACB;
+    --color-text-tertiary: #71849A;
+    --color-text-inverse: #0A0B10;
 
-    --color-accent: #0891b2;
-    --color-accent-hover: #0e7490;
-    --color-accent-subtle: rgba(8, 145, 178, 0.08);
-    --color-accent-glow: rgba(8, 145, 178, 0.25);
+    --color-accent: #19D3F0;
+    --color-accent-hover: #3BA7FF;
+    --color-accent-subtle: rgba(25, 211, 240, 0.1);
+    --color-accent-glow: rgba(25, 211, 240, 0.28);
 
-    --color-accent-amber: #f59e0b;
-    --color-accent-amber-hover: #d97706;
-    --color-accent-amber-subtle: rgba(245, 158, 11, 0.1);
-    --color-accent-purple: #8b5cf6;
-    --color-accent-purple-hover: #7c3aed;
-    --color-accent-purple-subtle: rgba(139, 92, 246, 0.1);
-    --color-accent-blue-subtle: rgba(8, 145, 178, 0.08);
+    --color-accent-amber: #FF8A00;
+    --color-accent-amber-hover: #FF8A00;
+    --color-accent-amber-subtle: rgba(255, 138, 0, 0.12);
+    --color-accent-purple: #6D28FF;
+    --color-accent-purple-hover: #8B5CF6;
+    --color-accent-purple-subtle: rgba(109, 40, 255, 0.1);
+    --color-accent-blue-subtle: rgba(59, 167, 255, 0.1);
 
-    --color-success: #16a34a;
-    --color-warning: #ca8a04;
-    --color-error: #dc2626;
+    --color-success: #C6F432;
+    --color-warning: #FF8A00;
+    --color-error: #FF8A00;
 
-    --color-code-bg: #f4f4f5;
-    --color-input-bg: #ffffff;
-    --color-input-border: #d4d4d8;
+    --color-code-bg: #0A0B10;
+    --color-input-bg: #0A0B10;
+    --color-input-border: rgba(25, 211, 240, 0.22);
 
-    --color-user-bubble: #0891b2;
-    --color-user-bubble-text: #ffffff;
-    --color-on-accent: #ffffff;
-    --color-disabled-bg: #e4e4e7;
+    --color-user-bubble: rgba(25, 211, 240, 0.16);
+    --color-user-bubble-text: #FFF8EE;
+    --color-on-accent: #0A0B10;
+    --color-disabled-bg: #1B1B35;
 
     --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
     --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
@@ -65,7 +65,7 @@
     --font-display: 'Chakra Petch', 'Space Grotesk', system-ui, sans-serif;
     --font-hud: 'IBM Plex Mono', 'SF Mono', 'JetBrains Mono', ui-monospace, monospace;
 
-    color-scheme: light;
+    color-scheme: dark;
   }
 
   .dark {
@@ -87,17 +87,17 @@
     --color-accent-subtle: rgba(34, 211, 238, 0.1);
     --color-accent-glow: rgba(34, 211, 238, 0.3);
 
-    --color-accent-amber: #f5a524;
+    --color-accent-amber: #FF8A00;
     --color-accent-amber-hover: #fbbf24;
-    --color-accent-amber-subtle: rgba(245, 165, 36, 0.12);
+    --color-accent-amber-subtle: rgba(255, 138, 0, 0.12);
     --color-accent-purple: #b794ff;
     --color-accent-purple-hover: #c9b0ff;
     --color-accent-purple-subtle: rgba(183, 148, 255, 0.12);
     --color-accent-blue-subtle: rgba(79, 209, 255, 0.12);
 
     --color-success: #3ddc97;
-    --color-warning: #f5a524;
-    --color-error: #ff6b6b;
+    --color-warning: #FF8A00;
+    --color-error: #FF8A00;
 
     --color-code-bg: #0c121a;
     --color-input-bg: #0c121a;
@@ -135,17 +135,17 @@
       --color-accent-subtle: rgba(34, 211, 238, 0.1);
       --color-accent-glow: rgba(34, 211, 238, 0.3);
 
-      --color-accent-amber: #f5a524;
+      --color-accent-amber: #FF8A00;
       --color-accent-amber-hover: #fbbf24;
-      --color-accent-amber-subtle: rgba(245, 165, 36, 0.12);
+      --color-accent-amber-subtle: rgba(255, 138, 0, 0.12);
       --color-accent-purple: #b794ff;
       --color-accent-purple-hover: #c9b0ff;
       --color-accent-purple-subtle: rgba(183, 148, 255, 0.12);
       --color-accent-blue-subtle: rgba(79, 209, 255, 0.12);
 
       --color-success: #3ddc97;
-      --color-warning: #f5a524;
-      --color-error: #ff6b6b;
+      --color-warning: #FF8A00;
+      --color-error: #FF8A00;
 
       --color-code-bg: #0c121a;
       --color-input-bg: #0c121a;
@@ -270,7 +270,7 @@
   .hljs-number,
   .hljs-regexp,
   .hljs-built_in,
-  .hljs-params { color: #d97706; }
+  .hljs-params { color: #FF8A00; }
   .dark .hljs-number,
   .dark .hljs-regexp,
   .dark .hljs-built_in,
@@ -674,7 +674,7 @@
 }
 @theme inline {
   --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  /* shadcn component tokens — namespaced to avoid collision with Ultron design tokens */
+  /* shadcn component tokens — namespaced to avoid collision with JARVIS design tokens */
   --color-cn-sidebar-ring: var(--sidebar-ring);
   --color-cn-sidebar-border: var(--sidebar-border);
   --color-cn-sidebar-accent-foreground: var(--sidebar-accent-foreground);

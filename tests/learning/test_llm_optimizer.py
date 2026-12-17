@@ -1,4 +1,4 @@
-"""Tests for ultron.optimize.llm_optimizer module."""
+"""Tests for jarvis.optimize.llm_optimizer module."""
 
 from __future__ import annotations
 
@@ -8,11 +8,11 @@ from unittest.mock import MagicMock
 
 import pytest
 
-from ultron.core.types import StepType, Trace, TraceStep
-from ultron.evals.core.backend import InferenceBackend
-from ultron.evals.core.types import RunSummary
-from ultron.learning.optimize.llm_optimizer import LLMOptimizer
-from ultron.learning.optimize.types import (
+from jarvis.core.types import StepType, Trace, TraceStep
+from jarvis.evals.core.backend import InferenceBackend
+from jarvis.evals.core.types import RunSummary
+from jarvis.learning.optimize.llm_optimizer import LLMOptimizer
+from jarvis.learning.optimize.types import (
     SampleScore,
     SearchDimension,
     SearchSpace,

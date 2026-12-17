@@ -6,10 +6,10 @@ from unittest.mock import MagicMock, patch
 
 import pytest
 
-from ultron.channels._stubs import ChannelStatus
-from ultron.channels.webhook import WebhookChannel
-from ultron.core.events import EventBus, EventType
-from ultron.core.registry import ChannelRegistry
+from jarvis.channels._stubs import ChannelStatus
+from jarvis.channels.webhook import WebhookChannel
+from jarvis.core.events import EventBus, EventType
+from jarvis.core.registry import ChannelRegistry
 
 
 @pytest.fixture(autouse=True)

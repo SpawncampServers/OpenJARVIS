@@ -7,12 +7,12 @@ from unittest.mock import MagicMock
 
 import pytest
 
-from ultron.agents._stubs import AgentContext
-from ultron.agents.native_react import NativeReActAgent
-from ultron.core.events import EventBus, EventType
-from ultron.core.registry import AgentRegistry
-from ultron.core.types import Conversation, Message, Role, ToolResult
-from ultron.tools._stubs import BaseTool, ToolSpec
+from jarvis.agents._stubs import AgentContext
+from jarvis.agents.native_react import NativeReActAgent
+from jarvis.core.events import EventBus, EventType
+from jarvis.core.registry import AgentRegistry
+from jarvis.core.types import Conversation, Message, Role, ToolResult
+from jarvis.tools._stubs import BaseTool, ToolSpec
 
 # ---------------------------------------------------------------------------
 # Helpers

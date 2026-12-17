@@ -4,9 +4,9 @@ from __future__ import annotations
 
 import pytest
 
-from ultron.core.types import RoutingContext
-from ultron.learning._stubs import QueryAnalyzer, RouterPolicy
-from ultron.learning.routing.router import DefaultQueryAnalyzer
+from jarvis.core.types import RoutingContext
+from jarvis.learning._stubs import QueryAnalyzer, RouterPolicy
+from jarvis.learning.routing.router import DefaultQueryAnalyzer
 
 
 class _DummyRouter(RouterPolicy):

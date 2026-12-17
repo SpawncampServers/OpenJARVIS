@@ -167,9 +167,9 @@ const styles: Record<string, React.CSSProperties> = {
     color: '#a6adc8',
   },
   error: {
-    color: '#f38588',
+    color: '#FF8A00',
     padding: 12,
-    backgroundColor: '#f3858811',
+    backgroundColor: '#FF8A0011',
     borderRadius: 8,
     fontSize: 13,
     marginBottom: 16,

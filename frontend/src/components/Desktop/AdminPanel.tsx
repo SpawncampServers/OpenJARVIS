@@ -95,8 +95,8 @@ const styles: Record<string, React.CSSProperties> = {
     boxShadow: '0 0 6px #a6e3a166',
   },
   healthDotUnhealthy: {
-    backgroundColor: '#f38588',
-    boxShadow: '0 0 6px #f3858866',
+    backgroundColor: '#FF8A00',
+    boxShadow: '0 0 6px #FF8A0066',
   },
   healthDotUnknown: {
     backgroundColor: '#a6adc8',
@@ -153,7 +153,7 @@ const styles: Record<string, React.CSSProperties> = {
     color: '#1e1e2e',
   },
   stopButton: {
-    backgroundColor: '#f38588',
+    backgroundColor: '#FF8A00',
     color: '#1e1e2e',
   },
   buttonDisabled: {
@@ -161,9 +161,9 @@ const styles: Record<string, React.CSSProperties> = {
     cursor: 'not-allowed',
   },
   error: {
-    color: '#f38588',
+    color: '#FF8A00',
     padding: 12,
-    backgroundColor: '#f3858811',
+    backgroundColor: '#FF8A0011',
     borderRadius: 8,
     fontSize: 13,
     marginBottom: 16,
@@ -272,7 +272,7 @@ export function AdminPanel({ apiUrl }: { apiUrl: string }) {
     setCommandRunning(true);
     setCommandOutput(null);
     try {
-      const output = await invoke<string>('run_ultron_command', {
+      const output = await invoke<string>('run_jarvis_command', {
         args: ['serve', '--port', '8000'],
       });
       setCommandOutput(output);
@@ -289,7 +289,7 @@ export function AdminPanel({ apiUrl }: { apiUrl: string }) {
     setCommandRunning(true);
     setCommandOutput(null);
     try {
-      const output = await invoke<string>('run_ultron_command', {
+      const output = await invoke<string>('run_jarvis_command', {
         args: ['stop'],
       });
       setCommandOutput(output);

@@ -6,13 +6,13 @@ import json
 
 import pytest
 
-from ultron.core.events import EventBus, EventType
-from ultron.core.types import ToolCall, ToolResult
-from ultron.security.audit import AuditLogger
-from ultron.security.capabilities import DEFAULT_TOOL_CAPABILITIES
-from ultron.security.types import ThreatLevel
-from ultron.tools._stubs import BaseTool, ToolExecutor, ToolSpec
-from ultron.tools.code_interpreter import CodeInterpreterTool
+from jarvis.core.events import EventBus, EventType
+from jarvis.core.types import ToolCall, ToolResult
+from jarvis.security.audit import AuditLogger
+from jarvis.security.capabilities import DEFAULT_TOOL_CAPABILITIES
+from jarvis.security.types import ThreatLevel
+from jarvis.tools._stubs import BaseTool, ToolExecutor, ToolSpec
+from jarvis.tools.code_interpreter import CodeInterpreterTool
 
 # ---------------------------------------------------------------------------
 # Helpers

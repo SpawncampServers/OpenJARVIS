@@ -35,8 +35,8 @@ const C = {
   overlay0: '#6c7086',
   accent: '#89b4fa',
   green: '#a6e3a1',
-  red: '#f38ba8',
-  peach: '#fab387',
+  amber: '#FF8A00',
+  peach: '#FF8A00',
   yellow: '#f9e2af',
   border: '#45475a',
 };
@@ -59,7 +59,7 @@ const STATUS_COLOR: Record<AgentStatus, string> = {
   idle: C.green,
   running: C.accent,
   paused: C.overlay0,
-  error: C.red,
+  error: C.amber,
   archived: C.overlay0,
   needs_attention: C.peach,
   budget_exceeded: C.peach,
@@ -409,7 +409,7 @@ function LaunchWizard({
                 ))}
               </div>
               {error && (
-                <p style={{ color: C.red, fontSize: 12, marginTop: 10 }}>{error}</p>
+                <p style={{ color: C.amber, fontSize: 12, marginTop: 10 }}>{error}</p>
               )}
             </div>
           )}
@@ -534,7 +534,7 @@ function InteractTab({ apiUrl, agentId }: { apiUrl: string; agentId: string }) {
 
       {/* Error */}
       {error && (
-        <div style={{ color: C.red, fontSize: 12, padding: '4px 0' }}>{error}</div>
+        <div style={{ color: C.amber, fontSize: 12, padding: '4px 0' }}>{error}</div>
       )}
 
       {/* Input area */}
@@ -595,7 +595,7 @@ function InteractTab({ apiUrl, agentId }: { apiUrl: string; agentId: string }) {
 function TasksTab({ tasks }: { tasks: AgentTask[] }) {
   const taskStatusColor = (s: string) => {
     if (s === 'completed') return C.green;
-    if (s === 'failed') return C.red;
+    if (s === 'failed') return C.amber;
     if (s === 'active') return C.accent;
     return C.overlay0;
   };
@@ -724,7 +724,7 @@ function OverviewTab({ agent, onRun, onPause, onResume, onRecover }: {
                   borderRadius: 4,
                   background:
                     ((agent.total_cost ?? 0) / agent.budget) > 0.9
-                      ? C.red
+                      ? C.amber
                       : ((agent.total_cost ?? 0) / agent.budget) > 0.75
                         ? C.yellow
                         : C.green,
@@ -921,7 +921,7 @@ function LogsTabContent({ apiUrl, agentId }: { apiUrl: string; agentId: string }
             <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
               <span style={{
                 width: 8, height: 8, borderRadius: '50%', display: 'inline-block',
-                background: t.outcome === 'success' ? C.green : C.red,
+                background: t.outcome === 'success' ? C.green : C.amber,
               }} />
               <span style={{ color: C.text, fontSize: 13 }}>{t.outcome}</span>
             </div>

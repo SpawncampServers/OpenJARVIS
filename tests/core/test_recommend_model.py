@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from ultron.core.config import GpuInfo, HardwareInfo, recommend_model
+from jarvis.core.config import GpuInfo, HardwareInfo, recommend_model
 
 
 class TestRecommendModelTiers:

@@ -43,7 +43,7 @@ JARVIS is that stack. It is a framework for local-first personal AI, built aroun
     Run the full chat UI locally with one script:
 
     ```bash
-    git clone https://github.com/codeWithNitish01/OpenJARVIS.git
+    git clone https://github.com/SpawncampServers/OpenJARVIS.git
     cd JARVIS
     ./scripts/quickstart.sh
     ```
@@ -59,16 +59,16 @@ JARVIS is that stack. It is a framework for local-first personal AI, built aroun
     **Step 1.** Start the backend:
 
     ```bash
-    git clone https://github.com/codeWithNitish01/OpenJARVIS.git
+    git clone https://github.com/SpawncampServers/OpenJARVIS.git
     cd JARVIS
     ./scripts/quickstart.sh
     ```
 
     **Step 2.** Download and open the desktop app:
 
-    [Download for macOS](https://github.com/codeWithNitish01/OpenJARVIS/releases/latest/download/JARVIS_universal.dmg){ .md-button .md-button--primary }
+    [Download for macOS](https://github.com/SpawncampServers/OpenJARVIS/releases/latest/download/JARVIS_universal.dmg){ .md-button .md-button--primary }
 
-    Also available for [Windows](https://github.com/codeWithNitish01/OpenJARVIS/releases/latest/download/JARVIS_x64-setup.exe), [Linux (DEB)](https://github.com/codeWithNitish01/OpenJARVIS/releases/latest/download/JARVIS_amd64.deb), and [Linux (RPM)](https://github.com/codeWithNitish01/OpenJARVIS/releases/latest/download/JARVIS_x86_64.rpm). See the [Downloads](downloads.md) page for details.
+    Also available for [Windows](https://github.com/SpawncampServers/OpenJARVIS/releases/latest/download/JARVIS_x64-setup.exe), [Linux (DEB)](https://github.com/SpawncampServers/OpenJARVIS/releases/latest/download/JARVIS_amd64.deb), and [Linux (RPM)](https://github.com/SpawncampServers/OpenJARVIS/releases/latest/download/JARVIS_x86_64.rpm). See the [Downloads](downloads.md) page for details.
 
     The app connects to `http://localhost:8000` automatically.
 

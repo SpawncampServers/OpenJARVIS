@@ -7,7 +7,7 @@ A personalized daily briefing that collects data from your connected services, s
 ### 1. Install and set up JARVIS
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenJARVIS.git
+git clone https://github.com/SpawncampServers/OpenJARVIS.git
 cd JARVIS
 uv sync --extra dev
 ```

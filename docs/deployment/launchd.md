@@ -7,7 +7,7 @@ JARVIS includes a launchd property list (plist) for running the API server as a 
 Before installing the service, ensure that JARVIS is installed and the `jarvis` command is available at `/usr/local/bin/jarvis`. If you installed via `uv` or `pip` with a different prefix, adjust the path in the plist accordingly.
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenJARVIS.git && cd JARVIS && uv sync --extra server
+git clone https://github.com/SpawncampServers/OpenJARVIS.git && cd JARVIS && uv sync --extra server
 which jarvis  # Verify the installation path
 ```
 

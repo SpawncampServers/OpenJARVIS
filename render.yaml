@@ -1,6 +1,6 @@
 # Render Blueprint for the JARVIS FastAPI server.
 # Deploys src/jarvis/server/app.py via deploy/docker/Dockerfile.
-# Apply at: https://dashboard.render.com/blueprint/new?repo=https://github.com/codeWithNitish01/OpenJARVIS
+# Apply at: https://dashboard.render.com/blueprint/new?repo=https://github.com/SpawncampServers/OpenJARVIS
 services:
   - type: web
     name: openjarvis-server

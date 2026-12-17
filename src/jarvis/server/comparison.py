@@ -281,7 +281,7 @@ COMPARISON_HTML = """\
     <div class="cta-sub">Install JARVIS and run AI locally
       with zero API costs.</div>
     <div class="code-block">
-      <code>git clone https://github.com/codeWithNitish01/OpenJARVIS.git
+      <code>git clone https://github.com/SpawncampServers/OpenJARVIS.git
 && cd OpenJARVIS && uv sync</code>
       <button class="copy-btn" id="copy-btn">Copy</button>
     </div>

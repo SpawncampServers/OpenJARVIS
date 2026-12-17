@@ -1,9 +1,9 @@
 site_name: JARVIS
-site_url: https://codeWithNitish01.github.io/OpenJARVIS/
+site_url: https://SpawncampServers.github.io/OpenJARVIS/
 site_description: Personal AI, On Personal Devices
 site_author: JARVIS Contributors
-repo_url: https://github.com/codeWithNitish01/OpenJARVIS
-repo_name: codeWithNitish01/OpenJARVIS
+repo_url: https://github.com/SpawncampServers/OpenJARVIS
+repo_name: SpawncampServers/OpenJARVIS
 edit_uri: edit/main/docs/
 
 copyright: Copyright &copy; 2026 JARVIS Contributors
@@ -139,7 +139,7 @@ extra:
     index_name: ""   # e.g. "openjarvis"
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/codeWithNitish01/OpenJARVIS
+      link: https://github.com/SpawncampServers/OpenJARVIS
 
 nav:
   - Home: index.md

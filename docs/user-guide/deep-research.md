@@ -7,7 +7,7 @@ A multi-hop research agent that searches across your indexed documents, cross-re
 ### 1. Install and initialize
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenJARVIS.git
+git clone https://github.com/SpawncampServers/OpenJARVIS.git
 cd JARVIS
 uv sync --extra dev
 jarvis init --preset deep-research --force

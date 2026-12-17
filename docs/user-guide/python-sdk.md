@@ -12,7 +12,7 @@ The JARVIS Python SDK provides a high-level interface for interacting with local
 ## Installation
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenJARVIS.git
+git clone https://github.com/SpawncampServers/OpenJARVIS.git
 cd JARVIS
 uv sync
 ```

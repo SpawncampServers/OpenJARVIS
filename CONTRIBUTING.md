@@ -37,7 +37,7 @@ These are great starting points for new contributors:
 - New eval datasets and scorers
 - Test coverage improvements
 
-Look for issues labeled [`good-first-issue`](https://github.com/codeWithNitish01/OpenJARVIS/labels/good-first-issue).
+Look for issues labeled [`good-first-issue`](https://github.com/SpawncampServers/OpenJARVIS/labels/good-first-issue).
 
 ### Ideal Contributions
 
@@ -77,7 +77,7 @@ To avoid wasted effort, note that PRs in these categories are unlikely to be mer
 ### Setup
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenJARVIS.git
+git clone https://github.com/SpawncampServers/OpenJARVIS.git
 cd JARVIS
 uv sync --extra dev
 ```
@@ -98,8 +98,8 @@ For detailed development setup, code conventions, and project structure, see the
 
 ## Claiming Issues
 
-1. Browse the [Roadmap](https://codeWithNitish01.github.io/OpenJARVIS/development/roadmap/) for an item that interests you
-2. Check if a [GitHub issue](https://github.com/codeWithNitish01/OpenJARVIS/issues) already exists for it — if not, [open one](https://github.com/codeWithNitish01/OpenJARVIS/issues/new/choose) describing what you'd like to work on
+1. Browse the [Roadmap](https://SpawncampServers.github.io/OpenJARVIS/development/roadmap/) for an item that interests you
+2. Check if a [GitHub issue](https://github.com/SpawncampServers/OpenJARVIS/issues) already exists for it — if not, [open one](https://github.com/SpawncampServers/OpenJARVIS/issues/new/choose) describing what you'd like to work on
 3. Comment **"take"** on the issue to get auto-assigned
 4. Fork, branch, and start working
 
@@ -117,7 +117,7 @@ For small fixes (typos, doc improvements, simple bug fixes), go ahead and open a
 
 For larger changes — new features, refactors, new dependencies — **open an issue first** to discuss the approach. This saves everyone time by catching design issues early.
 
-Use the appropriate [issue template](https://github.com/codeWithNitish01/OpenJARVIS/issues/new/choose):
+Use the appropriate [issue template](https://github.com/SpawncampServers/OpenJARVIS/issues/new/choose):
 - **Bug Report** — for bugs with reproduction steps
 - **Feature Request** — for new functionality
 - **New Eval Dataset** — for contributing benchmarks
@@ -191,5 +191,5 @@ This project follows the [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT.
 
 ## Questions?
 
-- Open a [Discussion](https://github.com/codeWithNitish01/OpenJARVIS/discussions) for questions and help
-- Check the [documentation](https://codeWithNitish01.github.io/OpenJARVIS/) for guides and API reference
+- Open a [Discussion](https://github.com/SpawncampServers/OpenJARVIS/discussions) for questions and help
+- Check the [documentation](https://SpawncampServers.github.io/OpenJARVIS/) for guides and API reference

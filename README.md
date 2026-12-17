@@ -9,7 +9,7 @@
 Say **"JARVIS"**. Ask anything. Get a spoken answer in under a second.<br>
 Free cloud models when they're faster, a local model when you're offline, and your data stays on your machine.
 
-[![Stars](https://img.shields.io/github/stars/codeWithNitish01/OpenJARVIS?style=social)](https://github.com/codeWithNitish01/OpenJARVIS/stargazers)
+[![Stars](https://img.shields.io/github/stars/SpawncampServers/OpenJARVIS?style=social)](https://github.com/SpawncampServers/OpenJARVIS/stargazers)
 [![License](https://img.shields.io/badge/license-Apache%202.0-green)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.11%E2%80%933.13-blue)](pyproject.toml)
 [![Local-first](https://img.shields.io/badge/local--first-127.0.0.1%20only-red)](#privacy-and-security)
@@ -85,7 +85,7 @@ Everything listens on `127.0.0.1` only. Nothing is reachable from your network.
 ## 1. Install
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenJARVIS.git
+git clone https://github.com/SpawncampServers/OpenJARVIS.git
 cd OpenJARVIS
 uv sync --extra desktop --extra voice --extra browser --group desktop-native
 cd frontend && npm install && cd ..
@@ -291,7 +291,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Good first contributions: new wake-word 
 
 **If JARVIS is useful to you, a ⭐ helps other people find it.**
 
-[![Star History](https://api.star-history.com/svg?repos=codeWithNitish01/OpenJARVIS&type=Date)](https://star-history.com/#codeWithNitish01/OpenJARVIS&Date)
+[![Star History](https://api.star-history.com/svg?repos=SpawncampServers/OpenJARVIS&type=Date)](https://star-history.com/#SpawncampServers/OpenJARVIS&Date)
 
 </div>
 

@@ -30,7 +30,7 @@ For unattended installs, consent explicitly with `--analytics` or decline with
 `--no-analytics`:
 
 ```bash
-curl -fsSL https://codeWithNitish01.github.io/OpenJARVIS/install.sh | bash -s -- --analytics
+curl -fsSL https://SpawncampServers.github.io/OpenJARVIS/install.sh | bash -s -- --analytics
 # Or: ... | bash -s -- --no-analytics
 jarvis init --analytics
 # Or: jarvis init --no-analytics

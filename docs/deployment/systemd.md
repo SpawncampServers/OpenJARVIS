@@ -15,7 +15,7 @@ Create the user and installation directory:
 ```bash
 sudo useradd --system --create-home --home-dir /opt/openjarvis openjarvis
 sudo -u openjarvis python3 -m venv /opt/openjarvis/.venv
-sudo -u openjarvis git clone https://github.com/codeWithNitish01/OpenJARVIS.git /opt/openjarvis/JARVIS
+sudo -u openjarvis git clone https://github.com/SpawncampServers/OpenJARVIS.git /opt/openjarvis/JARVIS
 cd /opt/openjarvis/JARVIS && sudo -u openjarvis uv sync --extra server
 ```
 

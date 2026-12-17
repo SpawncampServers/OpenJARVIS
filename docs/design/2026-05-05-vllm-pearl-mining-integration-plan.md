@@ -2740,7 +2740,7 @@ def _detect_hardware() -> HardwareInfo:
 def mine() -> None:
     """Pearl PoUW mining commands.
 
-    See https://codeWithNitish01.github.io/OpenJARVIS/user-guide/mining/ for the
+    See https://SpawncampServers.github.io/OpenJARVIS/user-guide/mining/ for the
     full guide.
     """
 

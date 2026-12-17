@@ -58,7 +58,7 @@ def test_download_aliases_copy_the_verified_versioned_files(tmp_path):
             **os.environ,
             "PATH": f"{tmp_path}{os.pathsep}{os.environ['PATH']}",
             "STABLE_TAG": "desktop-v1.0.5",
-            "GITHUB_REPOSITORY": "codeWithNitish01/OpenJARVIS",
+            "GITHUB_REPOSITORY": "SpawncampServers/OpenJARVIS",
             "RUNNER_TEMP": str(tmp_path / "runner temp"),
             "UPLOAD_LOG": str(log),
         },

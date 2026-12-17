@@ -19,7 +19,7 @@ your machine and the frontend connects via `localhost`.
 ### One-command setup
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenJARVIS.git
+git clone https://github.com/SpawncampServers/OpenJARVIS.git
 cd JARVIS
 ./scripts/quickstart.sh
 ```
@@ -39,7 +39,7 @@ If you prefer to run each step yourself:
 === "Step 1: Clone and install"
 
     ```bash
-    git clone https://github.com/codeWithNitish01/OpenJARVIS.git
+    git clone https://github.com/SpawncampServers/OpenJARVIS.git
     cd JARVIS
     uv sync --extra desktop
     uv run maturin develop -m rust/crates/jarvis-python/Cargo.toml
@@ -85,7 +85,7 @@ processing happens on your local machine — the app connects to the backend you
 **Step 1.** Start the backend (same as Browser App):
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenJARVIS.git
+git clone https://github.com/SpawncampServers/OpenJARVIS.git
 cd JARVIS
 ./scripts/quickstart.sh
 ```
@@ -94,12 +94,12 @@ cd JARVIS
 
 | Platform | Download |
 |----------|----------|
-| macOS (Universal) | [:material-download: **JARVIS.dmg**](https://github.com/codeWithNitish01/OpenJARVIS/releases/latest/download/JARVIS_universal.dmg) |
-| Windows (x64) | [:material-download: **JARVIS-setup.exe**](https://github.com/codeWithNitish01/OpenJARVIS/releases/latest/download/JARVIS_x64-setup.exe) |
-| Windows (ARM64) | [:material-download: **JARVIS-arm64-setup.exe**](https://github.com/codeWithNitish01/OpenJARVIS/releases/latest/download/JARVIS_arm64-setup.exe) |
-| Linux (DEB) | [:material-download: **JARVIS.deb**](https://github.com/codeWithNitish01/OpenJARVIS/releases/latest/download/JARVIS_amd64.deb) |
-| Linux (RPM) | [:material-download: **JARVIS.rpm**](https://github.com/codeWithNitish01/OpenJARVIS/releases/latest/download/JARVIS_x86_64.rpm) |
-| Linux (AppImage) | [:material-download: **JARVIS.AppImage**](https://github.com/codeWithNitish01/OpenJARVIS/releases/latest/download/JARVIS_amd64.AppImage) |
+| macOS (Universal) | [:material-download: **JARVIS.dmg**](https://github.com/SpawncampServers/OpenJARVIS/releases/latest/download/JARVIS_universal.dmg) |
+| Windows (x64) | [:material-download: **JARVIS-setup.exe**](https://github.com/SpawncampServers/OpenJARVIS/releases/latest/download/JARVIS_x64-setup.exe) |
+| Windows (ARM64) | [:material-download: **JARVIS-arm64-setup.exe**](https://github.com/SpawncampServers/OpenJARVIS/releases/latest/download/JARVIS_arm64-setup.exe) |
+| Linux (DEB) | [:material-download: **JARVIS.deb**](https://github.com/SpawncampServers/OpenJARVIS/releases/latest/download/JARVIS_amd64.deb) |
+| Linux (RPM) | [:material-download: **JARVIS.rpm**](https://github.com/SpawncampServers/OpenJARVIS/releases/latest/download/JARVIS_x86_64.rpm) |
+| Linux (AppImage) | [:material-download: **JARVIS.AppImage**](https://github.com/SpawncampServers/OpenJARVIS/releases/latest/download/JARVIS_amd64.AppImage) |
 
 The app connects to `http://localhost:8000` automatically.
 
@@ -111,12 +111,12 @@ The app connects to `http://localhost:8000` automatically.
     This is normal for open-source apps distributed outside the App Store.
 
 !!! tip "All releases"
-    Browse all versions on the [GitHub Releases](https://github.com/codeWithNitish01/OpenJARVIS/releases) page.
+    Browse all versions on the [GitHub Releases](https://github.com/SpawncampServers/OpenJARVIS/releases) page.
 
 ### Build from source
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenJARVIS.git
+git clone https://github.com/SpawncampServers/OpenJARVIS.git
 cd JARVIS/desktop
 npm install
 npm run tauri build
@@ -134,7 +134,7 @@ programmatically. Every feature is accessible from the terminal.
 ### Install
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenJARVIS.git
+git clone https://github.com/SpawncampServers/OpenJARVIS.git
 cd JARVIS
 uv sync
 uv run maturin develop -m rust/crates/jarvis-python/Cargo.toml
@@ -178,7 +178,7 @@ For programmatic access, the `JARVIS` class provides a high-level sync API.
 ### Install
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenJARVIS.git
+git clone https://github.com/SpawncampServers/OpenJARVIS.git
 cd JARVIS
 uv sync
 uv run maturin develop -m rust/crates/jarvis-python/Cargo.toml

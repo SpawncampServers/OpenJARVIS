@@ -18,7 +18,7 @@ Then open the Ubuntu (or Debian) shell that gets installed.
 ## Install JARVIS
 
 ```bash
-curl -fsSL https://codeWithNitish01.github.io/OpenJARVIS/install.sh | bash
+curl -fsSL https://SpawncampServers.github.io/OpenJARVIS/install.sh | bash
 ```
 
 About 3 minutes. Type `jarvis` to start.

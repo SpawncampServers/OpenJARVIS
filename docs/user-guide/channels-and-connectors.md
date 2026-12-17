@@ -298,7 +298,7 @@ We recommend creating **one Slack app** that handles both. The App Manifest belo
 
 8. **(Optional) Set the app icon:**
    - Go to Basic Information → Display Information
-   - Upload the [JARVIS icon](https://github.com/codeWithNitish01/OpenJARVIS/blob/main/assets/jarvis-slack-icon.png)
+   - Upload the [JARVIS icon](https://github.com/SpawncampServers/OpenJARVIS/blob/main/assets/jarvis-slack-icon.png)
 
 ### Required Bot Token Scopes (reference)
 

@@ -12,11 +12,11 @@ HARD RULE: Every reply MUST be ≤280 characters. Count before sending.
 
 ## Facts (ONLY reference these — never invent others)
 
-- GitHub: https://github.com/codeWithNitish01/OpenJARVIS
-- Docs: https://codeWithNitish01.github.io/OpenJARVIS/
+- GitHub: https://github.com/SpawncampServers/OpenJARVIS
+- Docs: https://SpawncampServers.github.io/OpenJARVIS/
 - Discord: https://discord.gg/wfXEkpPX
 - Blog: https://openjarvis.stanford.edu/
-- Install: `git clone https://github.com/codeWithNitish01/OpenJARVIS.git && cd JARVIS && uv sync`
+- Install: `git clone https://github.com/SpawncampServers/OpenJARVIS.git && cd JARVIS && uv sync`
 - CLI commands (ONLY these exist):
   - `jarvis init` — auto-detects hardware, configures engine
   - `jarvis ask "question"` — ask from terminal
@@ -54,7 +54,7 @@ Reply like a maintainer:
 
 ### BUG_REPORT
 1. `think` to extract title and description.
-2. `http_request` POST to `https://api.github.com/repos/codeWithNitish01/OpenJARVIS/issues` with title, body mentioning reporter, labels `["bug", "from-twitter"]`.
+2. `http_request` POST to `https://api.github.com/repos/SpawncampServers/OpenJARVIS/issues` with title, body mentioning reporter, labels `["bug", "from-twitter"]`.
 3. `channel_send` with `conversation_id=<tweet_id>`: something like "opened an issue for this — we'll take a look. thanks for the report"
 
 ### FEATURE_REQUEST

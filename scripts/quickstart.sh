@@ -6,7 +6,7 @@ set -euo pipefail
 # the backend API server and frontend, then opens the browser.
 #
 # Usage:
-#   git clone https://github.com/codeWithNitish01/OpenJARVIS.git
+#   git clone https://github.com/SpawncampServers/OpenJARVIS.git
 #   cd JARVIS
 #   ./scripts/quickstart.sh
 # ──────────────────────────────────────────────────────────────────────

@@ -2,7 +2,7 @@
 # install.sh — JARVIS curl-pipe-bash installer.
 #
 # Usage:
-#   curl -fsSL https://codeWithNitish01.github.io/OpenJARVIS/install.sh | bash
+#   curl -fsSL https://SpawncampServers.github.io/OpenJARVIS/install.sh | bash
 #
 # Flags (only used in tests / power users):
 #   --no-bg-orchestrator   Skip the detached background orchestrator
@@ -13,7 +13,7 @@
 #
 # Environment overrides:
 #   OPENJARVIS_HOME        Install dir (default: $HOME/.openjarvis)
-#   OPENJARVIS_REPO_URL    git repo URL (default: https://github.com/codeWithNitish01/OpenJARVIS.git)
+#   OPENJARVIS_REPO_URL    git repo URL (default: https://github.com/SpawncampServers/OpenJARVIS.git)
 #   OPENJARVIS_FORCE_WSL   Set 1 to force WSL detection (testing)
 
 set -euo pipefail
@@ -60,13 +60,13 @@ JARVIS runs on Windows via WSL2. Two paths:
 
      Open the Ubuntu shell that gets installed, then re-run:
 
-       curl -fsSL https://codeWithNitish01.github.io/OpenJARVIS/install.sh | bash
+       curl -fsSL https://SpawncampServers.github.io/OpenJARVIS/install.sh | bash
 
   2. Desktop app — download the .exe from the Releases page:
-     https://github.com/codeWithNitish01/OpenJARVIS/releases
+     https://github.com/SpawncampServers/OpenJARVIS/releases
 
 See the WSL2 install guide for the full walkthrough:
-  https://codeWithNitish01.github.io/OpenJARVIS/getting-started/wsl2/
+  https://SpawncampServers.github.io/OpenJARVIS/getting-started/wsl2/
 EOF
         exit 1
         ;;
@@ -159,7 +159,7 @@ Two ways forward:
        Arch:          sudo pacman -S $tool
 
   2. Pre-authenticate sudo before piping (caches credentials for 5 min):
-       sudo -v && curl -fsSL https://codeWithNitish01.github.io/OpenJARVIS/install.sh | bash
+       sudo -v && curl -fsSL https://SpawncampServers.github.io/OpenJARVIS/install.sh | bash
 EOF
         exit 1
     fi
@@ -230,7 +230,7 @@ fi
 # unset, $XDG_DATA_HOME/openjarvis if XDG_DATA_HOME is set). With nothing set
 # the root is ~/.openjarvis, so existing installs are untouched.
 OPENJARVIS_HOME="${OPENJARVIS_HOME:-$HOME/.openjarvis}"
-OPENJARVIS_REPO_URL="${OPENJARVIS_REPO_URL:-https://github.com/codeWithNitish01/OpenJARVIS.git}"
+OPENJARVIS_REPO_URL="${OPENJARVIS_REPO_URL:-https://github.com/SpawncampServers/OpenJARVIS.git}"
 SRC_DIR="$OPENJARVIS_HOME/src"
 VENV_DIR="$OPENJARVIS_HOME/.venv"
 STATE_DIR="$OPENJARVIS_HOME/.state"
@@ -282,7 +282,7 @@ Help improve JARVIS by sharing optional install and usage statistics.
 Data includes installation and feature usage, timings, token counts, error
 categories, environment metadata, and a random installation ID.
 Recipient: the JARVIS team's PostHog analytics endpoint.
-Privacy details: https://codeWithNitish01.github.io/OpenJARVIS/telemetry/
+Privacy details: https://SpawncampServers.github.io/OpenJARVIS/telemetry/
 You can disable sharing later: jarvis config set analytics.enabled false
 (then restart the server and reload the app).
 Declining does not change JARVIS functionality.

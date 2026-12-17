@@ -18,7 +18,7 @@ def ask_analytics_consent(host: str | None = None) -> bool:
         "Data includes feature usage, timings, token counts, error categories,\n"
         "environment metadata, and a random installation ID.\n"
         "Recipient: the JARVIS team's PostHog analytics endpoint.\n"
-        "Privacy details: https://codeWithNitish01.github.io/OpenJARVIS/telemetry/\n"
+        "Privacy details: https://SpawncampServers.github.io/OpenJARVIS/telemetry/\n"
         "You can disable sharing later: jarvis config set analytics.enabled false\n"
         "(then restart the server and reload the app).\n"
         "Declining does not change JARVIS functionality.",

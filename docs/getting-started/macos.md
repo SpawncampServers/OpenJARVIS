@@ -1,7 +1,7 @@
 # macOS Install
 
 ```bash
-curl -fsSL https://codeWithNitish01.github.io/OpenJARVIS/install.sh | bash
+curl -fsSL https://SpawncampServers.github.io/OpenJARVIS/install.sh | bash
 ```
 
 Works on Intel and Apple Silicon. The installer auto-detects your CPU/GPU.

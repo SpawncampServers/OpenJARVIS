@@ -7,7 +7,7 @@ JARVIS includes an OpenAI-compatible API server built on FastAPI and uvicorn. It
 The server requires the `[server]` extra (FastAPI + uvicorn):
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenJARVIS.git
+git clone https://github.com/SpawncampServers/OpenJARVIS.git
 cd JARVIS
 uv sync --extra server
 ```

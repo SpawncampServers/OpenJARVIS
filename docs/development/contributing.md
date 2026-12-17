@@ -18,7 +18,7 @@ contribute code to JARVIS.
 ### Clone and Install
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenJARVIS.git
+git clone https://github.com/SpawncampServers/OpenJARVIS.git
 cd JARVIS
 uv sync --extra dev
 ```

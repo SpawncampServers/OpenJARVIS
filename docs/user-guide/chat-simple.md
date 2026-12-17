@@ -14,7 +14,7 @@ ollama pull qwen3.5:4b
 ### 2. Install and initialize JARVIS
 
 ```bash
-git clone https://github.com/codeWithNitish01/OpenJARVIS.git
+git clone https://github.com/SpawncampServers/OpenJARVIS.git
 cd JARVIS
 uv sync
 jarvis init --preset chat-simple --force
@@ -113,7 +113,7 @@ The server is OpenAI-compatible, so any client that works with the OpenAI API ca
 ## Using the Desktop App
 
 1. Start the backend: `jarvis serve` (or `./scripts/quickstart.sh`)
-2. Download and open the desktop app from the [releases page](https://github.com/codeWithNitish01/OpenJARVIS/releases)
+2. Download and open the desktop app from the [releases page](https://github.com/SpawncampServers/OpenJARVIS/releases)
 3. The app connects to `http://localhost:8000` automatically
 
 ## Switching Models

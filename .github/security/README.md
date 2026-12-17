@@ -45,7 +45,7 @@ review/linear-history rules. An account with repository Administration access
 can apply it once with:
 
 ```sh
-gh api --method POST repos/codeWithNitish01/OpenJARVIS/rulesets \
+gh api --method POST repos/SpawncampServers/OpenJARVIS/rulesets \
   --input .github/security/required-checks.json
 ```
 

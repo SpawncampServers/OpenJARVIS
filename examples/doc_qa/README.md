@@ -5,7 +5,7 @@ with context-augmented retrieval and citations.
 
 ## Requirements
 
-- JARVIS installed (`git clone https://github.com/codeWithNitish01/OpenJARVIS.git && cd JARVIS && uv sync` or `uv sync --extra dev`)
+- JARVIS installed (`git clone https://github.com/SpawncampServers/OpenJARVIS.git && cd JARVIS && uv sync` or `uv sync --extra dev`)
 - An inference engine running (Ollama, cloud API, vLLM, etc.)
 - A memory backend available (SQLite is the built-in default)
 

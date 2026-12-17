@@ -7,11 +7,11 @@ from unittest.mock import MagicMock, patch
 
 import pytest
 
-from tests.channels.channel_test_helpers import make_common_channel_tests
 from jarvis.channels._stubs import ChannelStatus
 from jarvis.channels.whatsapp import WhatsAppChannel
 from jarvis.core.events import EventBus, EventType
 from jarvis.core.registry import ChannelRegistry
+from tests.channels.channel_test_helpers import make_common_channel_tests
 
 
 @pytest.fixture(autouse=True)

@@ -6,8 +6,8 @@ from pathlib import Path
 
 from jarvis.core.config import (
     HardwareInfo,
-    LearningConfig,
     JARVISConfig,
+    LearningConfig,
     generate_default_toml,
     load_config,
 )

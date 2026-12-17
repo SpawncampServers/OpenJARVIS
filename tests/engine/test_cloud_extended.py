@@ -7,7 +7,6 @@ from unittest import mock
 
 import pytest
 
-from tests.engine.conftest import CLOUD_KEY_ENV_VARS
 from jarvis.core.registry import EngineRegistry
 from jarvis.core.types import Message, Role
 from jarvis.engine._base import EngineConnectionError
@@ -21,6 +20,7 @@ from jarvis.engine.cloud import (
     _is_google_model,
     estimate_cost,
 )
+from tests.engine.conftest import CLOUD_KEY_ENV_VARS
 
 
 def _make_cloud_engine(monkeypatch: pytest.MonkeyPatch) -> CloudEngine:

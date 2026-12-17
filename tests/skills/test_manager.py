@@ -545,9 +545,9 @@ class TestSkillManagerOverlayLoading:
         from unittest.mock import patch
 
         from jarvis.core.config import (
+            JARVISConfig,
             LearningConfig,
             SkillsLearningConfig,
-            JARVISConfig,
         )
         from jarvis.core.events import EventBus
         from jarvis.skills.manager import SkillManager

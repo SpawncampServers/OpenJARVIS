@@ -7,7 +7,7 @@ from importlib.metadata import version as _pkg_version
 from typing import TYPE_CHECKING, Any
 
 if TYPE_CHECKING:
-    from jarvis.sdk import MemoryHandle, SystemBuilder, JARVIS, JARVISSystem
+    from jarvis.sdk import JARVIS, JARVISSystem, MemoryHandle, SystemBuilder
 
 try:
     __version__ = _pkg_version("openjarvis")

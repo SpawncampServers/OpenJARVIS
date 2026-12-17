@@ -9,8 +9,6 @@ from unittest.mock import MagicMock
 
 import pytest
 
-from tests.agents.fake_engine import FakeEngine
-from tests.agents.scenario_harness import FakeSystem
 from jarvis.agents._stubs import AgentResult
 from jarvis.agents.executor import AgentExecutor
 from jarvis.agents.manager import AgentManager
@@ -21,6 +19,8 @@ from jarvis.core.events import EventBus, EventType
 from jarvis.core.registry import AgentRegistry, ToolRegistry
 from jarvis.core.types import Role, ToolResult
 from jarvis.tools._stubs import BaseTool, ToolSpec
+from tests.agents.fake_engine import FakeEngine
+from tests.agents.scenario_harness import FakeSystem
 
 
 class _CapturingToolAgent:

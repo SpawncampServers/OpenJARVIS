@@ -9,7 +9,7 @@ import pytest
 
 from jarvis.core.config import JARVISConfig
 from jarvis.core.events import EventBus
-from jarvis.system import SystemBuilder, JARVISSystem
+from jarvis.system import JARVISSystem, SystemBuilder
 
 
 class TestJARVISSystem:
@@ -361,7 +361,7 @@ class TestSystemBuilder:
         assert builder._traces is False
 
     def test_import_works(self):
-        from jarvis.system import SystemBuilder, JARVISSystem
+        from jarvis.system import JARVISSystem, SystemBuilder
 
         assert JARVISSystem is not None
         assert SystemBuilder is not None

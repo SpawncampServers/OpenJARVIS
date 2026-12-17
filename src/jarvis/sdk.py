@@ -12,7 +12,7 @@ from jarvis.core.config import JARVISConfig, load_config
 from jarvis.core.events import EventBus
 from jarvis.core.types import Message, Role
 from jarvis.engine._discovery import get_engine
-from jarvis.system import SystemBuilder, JARVISSystem
+from jarvis.system import JARVISSystem, SystemBuilder
 from jarvis.telemetry.instrumented_engine import InstrumentedEngine
 from jarvis.telemetry.store import TelemetryStore
 

@@ -95,7 +95,7 @@ class TestOptimizeConfig:
     """Tests for OptimizeConfig in JARVISConfig."""
 
     def test_optimize_config_in_jarvis_config(self):
-        from jarvis.core.config import OptimizeConfig, JARVISConfig
+        from jarvis.core.config import JARVISConfig, OptimizeConfig
 
         cfg = JARVISConfig()
         assert isinstance(cfg.optimize, OptimizeConfig)

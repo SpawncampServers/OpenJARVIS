@@ -5,8 +5,8 @@ from __future__ import annotations
 from jarvis.core.config import (
     AgentConfig,
     HardwareInfo,
-    ServerConfig,
     JARVISConfig,
+    ServerConfig,
     generate_default_toml,
 )
 

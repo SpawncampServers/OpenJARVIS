@@ -65,9 +65,9 @@ class TestOrchestratorRunSkillTrigger:
 
     def _make_config(self, *, auto_optimize: bool):
         from jarvis.core.config import (
+            JARVISConfig,
             LearningConfig,
             SkillsLearningConfig,
-            JARVISConfig,
         )
 
         cfg = JARVISConfig()

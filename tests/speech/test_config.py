@@ -1,6 +1,6 @@
 """Tests for speech configuration."""
 
-from jarvis.core.config import SpeechConfig, JARVISConfig
+from jarvis.core.config import JARVISConfig, SpeechConfig
 
 
 def test_speech_config_defaults():

@@ -5,11 +5,11 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from typing import Any
 
-from tests.agents.fake_engine import FakeEngine
 from jarvis.agents.executor import AgentExecutor
 from jarvis.agents.manager import AgentManager
 from jarvis.agents.scheduler import AgentScheduler
 from jarvis.core.events import EventBus
+from tests.agents.fake_engine import FakeEngine
 
 
 @dataclass(slots=True)

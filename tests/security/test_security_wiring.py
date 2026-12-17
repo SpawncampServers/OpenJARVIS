@@ -7,8 +7,8 @@ from unittest.mock import MagicMock
 from jarvis.agents._stubs import AgentResult, ToolUsingAgent
 from jarvis.core.config import (
     CapabilitiesConfig,
-    SecurityConfig,
     JARVISConfig,
+    SecurityConfig,
 )
 from jarvis.core.events import EventBus
 from jarvis.core.registry import AgentRegistry

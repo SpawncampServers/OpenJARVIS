@@ -4,12 +4,12 @@ from __future__ import annotations
 
 import pytest
 
-from tests.agents.fake_engine import FakeEngine
-from tests.agents.scenario_harness import FakeSystem, ScenarioHarness
 from jarvis.agents.executor import AgentExecutor
 from jarvis.agents.manager import AgentManager
 from jarvis.agents.scheduler import AgentScheduler
 from jarvis.core.events import EventBus
+from tests.agents.fake_engine import FakeEngine
+from tests.agents.scenario_harness import FakeSystem, ScenarioHarness
 
 
 @pytest.fixture

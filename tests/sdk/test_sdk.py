@@ -8,7 +8,7 @@ import pytest
 
 import jarvis
 from jarvis.core.config import JARVISConfig
-from jarvis.sdk import MemoryHandle, JARVIS
+from jarvis.sdk import JARVIS, MemoryHandle
 
 
 def _make_engine(content="Hello from SDK"):

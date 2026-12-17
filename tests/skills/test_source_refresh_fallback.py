@@ -9,7 +9,7 @@ import pytest
 from click.testing import CliRunner
 
 from jarvis.cli import cli
-from jarvis.core.config import SkillSourceConfig, JARVISConfig
+from jarvis.core.config import JARVISConfig, SkillSourceConfig
 from jarvis.skills.sources.github import GitHubResolver
 from jarvis.skills.sources.hermes import HermesResolver
 from jarvis.skills.sources.openclaw import OpenClawResolver

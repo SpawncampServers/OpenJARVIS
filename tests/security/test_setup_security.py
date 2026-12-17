@@ -8,7 +8,7 @@ from unittest.mock import MagicMock
 import pytest
 
 import jarvis.security.scanner as scanner_module
-from jarvis.core.config import CapabilitiesConfig, SecurityConfig, JARVISConfig
+from jarvis.core.config import CapabilitiesConfig, JARVISConfig, SecurityConfig
 from jarvis.core.events import EventBus
 from jarvis.security import SecurityContext, setup_security
 

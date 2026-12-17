@@ -5,7 +5,6 @@ import os
 
 import pytest
 
-from tests.tools.test_tool_registration import EXPECTED_TOOLS as EXPECTED_BUILTIN_TOOLS
 from jarvis.core.config import JARVISConfig, load_config
 from jarvis.security.data_boundary_audit import (
     API_KEY_ENV_VARS,
@@ -27,6 +26,7 @@ from jarvis.security.data_boundary_audit import (
     WEB_SEARCH_TOOLS,
     build_data_boundary_report,
 )
+from tests.tools.test_tool_registration import EXPECTED_TOOLS as EXPECTED_BUILTIN_TOOLS
 
 EXPECTED_BROWSER_TOOLS = {
     "browser_navigate",

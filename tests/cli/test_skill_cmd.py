@@ -137,7 +137,7 @@ class TestSkillSearchCommand:
         assert result.exit_code == 0
 
     def test_search_no_sources_configured(self) -> None:
-        from jarvis.core.config import SkillsConfig, JARVISConfig
+        from jarvis.core.config import JARVISConfig, SkillsConfig
 
         cfg = JARVISConfig()
         cfg.skills = SkillsConfig(sources=[])
@@ -150,9 +150,9 @@ class TestSkillSearchCommand:
         from pathlib import Path as _P
 
         from jarvis.core.config import (
+            JARVISConfig,
             SkillsConfig,
             SkillSourceConfig,
-            JARVISConfig,
         )
         from jarvis.skills.sources.base import ResolvedSkill
 
@@ -220,9 +220,9 @@ class TestSkillSourcesCommand:
         from unittest.mock import patch
 
         from jarvis.core.config import (
+            JARVISConfig,
             SkillsConfig,
             SkillSourceConfig,
-            JARVISConfig,
         )
 
         cfg = JARVISConfig()
